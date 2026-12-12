@@ -1,0 +1,564 @@
+
+.ww-about {
+  --about-navy: #102a43;
+  --about-teal: #00a99d;
+  --about-gold: #fca311;
+  --about-text: #526477;
+  --about-light: #f5f8fa;
+  color: var(--about-navy);
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.ww-about * {
+  box-sizing: border-box;
+}
+
+.ww-about a {
+  text-decoration: none;
+}
+
+.ww-about img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ww-about .section-space {
+  padding: 100px 8%;
+}
+
+/* HERO */
+
+.ww-about .about-hero {
+  min-height: 590px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 90px 8%;
+  background:
+    linear-gradient(90deg, rgba(7, 24, 42, 0.88), rgba(7, 24, 42, 0.24)),
+    url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=90")
+      center 50% / cover no-repeat;
+}
+
+.ww-about .about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(7, 24, 42, 0.32),
+    transparent 45%
+  );
+}
+
+.ww-about .about-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  animation: aboutFadeUp 0.8s ease both;
+}
+
+.ww-about .about-eyebrow,
+.ww-about .about-section-label {
+  display: inline-block;
+  color: var(--about-teal);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+.ww-about .about-hero .about-eyebrow {
+  color: #8ff5e9;
+}
+
+.ww-about .about-hero h1 {
+  margin: 20px 0;
+  color: #ffffff;
+  font-size: clamp(40px, 6vw, 76px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.ww-about .about-hero h1 span {
+  color: var(--about-gold);
+}
+
+.ww-about .about-hero-content > p {
+  max-width: 590px;
+  margin: 0;
+  color: #e4edf5;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.ww-about .about-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.ww-about .about-btn {
+  min-height: 50px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 23px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 750;
+  transition: 0.25s ease;
+}
+
+.ww-about .about-btn-primary {
+  background: var(--about-teal);
+  color: #ffffff;
+}
+
+.ww-about .about-btn-primary:hover {
+  background: #07877f;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 169, 157, 0.2);
+}
+
+.ww-about .about-btn-outline {
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.ww-about .about-btn-outline:hover {
+  background: #ffffff;
+  color: var(--about-navy);
+}
+
+.ww-about .about-hero-label {
+  position: absolute;
+  right: 8%;
+  bottom: 30px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.ww-about .about-hero-label span {
+  color: var(--about-gold);
+  margin-right: 7px;
+}
+
+/* INTRODUCTION */
+
+.ww-about .about-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.ww-about .about-intro-image {
+  position: relative;
+  height: 440px;
+  border-radius: 16px;
+}
+
+.ww-about .about-intro-image > img {
+  border-radius: 16px;
+}
+
+.ww-about .about-image-badge {
+  position: absolute;
+  right: -22px;
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 18px 22px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(16, 42, 67, 0.13);
+}
+
+.ww-about .about-badge-icon {
+  color: var(--about-teal);
+  font-size: 28px;
+}
+
+.ww-about .about-image-badge strong,
+.ww-about .about-image-badge small {
+  display: block;
+}
+
+.ww-about .about-image-badge strong {
+  font-size: 15px;
+}
+
+.ww-about .about-image-badge small {
+  margin-top: 5px;
+  color: var(--about-text);
+  font-size: 11px;
+}
+
+.ww-about .about-intro-text h2,
+.ww-about .about-section-heading h2 {
+  margin: 16px 0;
+  font-size: clamp(30px, 3.7vw, 45px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+}
+
+.ww-about .about-intro-text h2 span,
+.ww-about .about-section-heading h2 span {
+  color: var(--about-teal);
+}
+
+.ww-about .about-intro-text > p,
+.ww-about .about-section-heading > p {
+  color: var(--about-text);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.ww-about .about-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+  color: var(--about-teal);
+  font-weight: 800;
+}
+
+.ww-about .about-text-link span {
+  transition: transform 0.2s ease;
+}
+
+.ww-about .about-text-link:hover span {
+  transform: translateX(5px);
+}
+
+/* FEATURES */
+
+.ww-about .about-features {
+  background: var(--about-light);
+}
+
+.ww-about .about-section-heading {
+  max-width: 720px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.ww-about .about-section-heading > p {
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.ww-about .about-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ww-about .about-feature-card {
+  position: relative;
+  padding: 27px 23px 30px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e8eef2;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ww-about .about-feature-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 38px rgba(16, 42, 67, 0.09);
+}
+
+.ww-about .about-feature-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 27px;
+}
+
+.ww-about .about-feature-icon {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  background: #e8faf7;
+  border-radius: 12px;
+  font-size: 26px;
+}
+
+.ww-about .about-feature-number {
+  color: #bdcbd5;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ww-about .about-feature-card h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.ww-about .about-feature-card p,
+.ww-about .about-value-item p {
+  margin: 0;
+  color: var(--about-text);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.ww-about .about-card-line {
+  width: 38px;
+  height: 3px;
+  margin-top: 24px;
+  background: var(--about-gold);
+  border-radius: 3px;
+}
+
+/* MISSION */
+
+.ww-about .about-mission {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 490px;
+  background: var(--about-navy);
+}
+
+.ww-about .about-mission-image {
+  min-height: 490px;
+}
+
+.ww-about .about-mission-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 75px 12%;
+}
+
+.ww-about .about-mission-content .about-section-label {
+  color: #8ff5e9;
+}
+
+.ww-about .about-mission-content h2 {
+  margin: 18px 0;
+  color: #ffffff;
+  font-size: clamp(30px, 3.5vw, 44px);
+  line-height: 1.25;
+  letter-spacing: -1px;
+}
+
+.ww-about .about-mission-content h2 span {
+  color: var(--about-gold);
+}
+
+.ww-about .about-mission-content p {
+  color: #d2dce6;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.ww-about .about-mission-content .about-btn {
+  margin-top: 18px;
+}
+
+/* VALUES */
+
+.ww-about .about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.ww-about .about-value-item {
+  display: flex;
+  gap: 20px;
+  padding-top: 22px;
+  border-top: 1px solid #dce5eb;
+}
+
+.ww-about .about-value-number {
+  color: var(--about-teal);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.ww-about .about-value-item h3 {
+  margin: 4px 0 12px;
+  font-size: 18px;
+}
+
+/* CALL TO ACTION */
+
+.ww-about .about-cta {
+  position: relative;
+  padding: 90px 8%;
+  text-align: center;
+  background:
+    linear-gradient(rgba(11, 35, 54, 0.88), rgba(11, 35, 54, 0.9)),
+    url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1800&q=85")
+      center / cover no-repeat;
+}
+
+.ww-about .about-cta-content {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.ww-about .about-cta .about-section-label {
+  color: #8ff5e9;
+}
+
+.ww-about .about-cta h2 {
+  margin: 18px 0;
+  color: #ffffff;
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.ww-about .about-cta h2 span {
+  color: var(--about-gold);
+}
+
+.ww-about .about-cta p {
+  max-width: 560px;
+  margin: 0 auto 27px;
+  color: #e0eaf2;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* ANIMATION */
+
+@keyframes aboutFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .ww-about .section-space {
+    padding: 75px 6%;
+  }
+
+  .ww-about .about-intro {
+    gap: 45px;
+  }
+
+  .ww-about .about-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ww-about .about-mission-content {
+    padding: 55px 8%;
+  }
+}
+
+@media (max-width: 700px) {
+  .ww-about .section-space {
+    padding: 60px 6%;
+  }
+
+  .ww-about .about-hero {
+    min-height: 560px;
+    padding: 75px 6%;
+    background-position: center;
+  }
+
+  .ww-about .about-hero h1 {
+    font-size: clamp(38px, 10vw, 54px);
+    letter-spacing: -1.3px;
+  }
+
+  .ww-about .about-hero-content > p {
+    font-size: 15px;
+  }
+
+  .ww-about .about-hero-label {
+    right: 6%;
+    font-size: 9px;
+  }
+
+  .ww-about .about-hero-buttons {
+    align-items: stretch;
+  }
+
+  .ww-about .about-btn {
+    padding: 13px 15px;
+    font-size: 13px;
+  }
+
+  .ww-about .about-intro,
+  .ww-about .about-mission {
+    grid-template-columns: 1fr;
+  }
+
+  .ww-about .about-intro {
+    gap: 45px;
+  }
+
+  .ww-about .about-intro-image {
+    height: 320px;
+    margin-right: 10px;
+  }
+
+  .ww-about .about-image-badge {
+    right: -10px;
+    bottom: 18px;
+    padding: 13px 15px;
+  }
+
+  .ww-about .about-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ww-about .about-feature-card {
+    padding: 23px;
+  }
+
+  .ww-about .about-mission-image {
+    min-height: 300px;
+    height: 300px;
+  }
+
+  .ww-about .about-mission-content {
+    padding: 55px 6%;
+  }
+
+  .ww-about .about-values-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .ww-about .about-cta {
+    padding: 65px 6%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ww-about *,
+  .ww-about *::before,
+  .ww-about *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

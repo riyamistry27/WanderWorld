@@ -1,0 +1,597 @@
+
+/* ================================
+   WANDERWORLD PREMIUM BOOKING PAGE
+================================ */
+
+.ww-book {
+  --book-navy: #102a43;
+  --book-teal: #00a99d;
+  --book-gold: #fca311;
+  --book-light: #f5f8fa;
+  --book-text: #526477;
+  color: var(--book-navy);
+  background: #ffffff;
+  min-height: 100vh;
+  font-family: inherit;
+}
+
+.ww-book * {
+  box-sizing: border-box;
+}
+
+.ww-book .booking-hero {
+  min-height: 430px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  padding: 70px max(7%, calc((100% - 1200px) / 2));
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ww-book .booking-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 28, 46, 0.94) 0%,
+    rgba(8, 28, 46, 0.76) 55%,
+    rgba(8, 28, 46, 0.25) 100%
+  );
+}
+
+.ww-book .booking-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 750px;
+}
+
+.ww-book .booking-eyebrow,
+.ww-book .booking-label {
+  display: inline-block;
+  color: var(--book-teal);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 13px;
+}
+
+.ww-book .booking-eyebrow {
+  color: var(--book-gold);
+}
+
+.ww-book .booking-hero h1 {
+  color: #ffffff;
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.12;
+  font-weight: 800;
+  margin: 0 0 20px;
+  letter-spacing: -1.5px;
+}
+
+.ww-book .booking-hero h1 span {
+  color: var(--book-gold);
+}
+
+.ww-book .booking-hero-content > p {
+  max-width: 570px;
+  color: #e4edf3;
+  line-height: 1.8;
+  font-size: 15px;
+  margin: 0;
+}
+
+.ww-book .booking-hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 25px;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.ww-book .booking-hero-points span::first-letter {
+  color: var(--book-teal);
+}
+
+.ww-book .booking-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 75px 24px 90px;
+}
+
+.ww-book .booking-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.ww-book .booking-heading h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 800;
+  color: var(--book-navy);
+  margin: 0 0 13px;
+  letter-spacing: -1px;
+}
+
+.ww-book .booking-heading h2 span {
+  color: var(--book-teal);
+}
+
+.ww-book .booking-heading > p {
+  color: var(--book-text);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ww-book .booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.85fr);
+  align-items: start;
+  gap: 28px;
+}
+
+.ww-book .booking-form-card,
+.ww-book .booking-summary {
+  border: 1px solid #e5edf1;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 15px 45px rgba(16, 42, 67, 0.07);
+  overflow: hidden;
+}
+
+.ww-book .booking-form-card {
+  padding: 32px;
+}
+
+.ww-book .booking-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e8eef2;
+}
+
+.ww-book .booking-form-heading .booking-label {
+  margin-bottom: 7px;
+}
+
+.ww-book .booking-form-heading h3 {
+  font-size: 23px;
+  color: var(--book-navy);
+  font-weight: 800;
+  margin: 0;
+}
+
+.ww-book .booking-step {
+  color: var(--book-teal);
+  background: #e8faf7;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.ww-book .booking-input-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px 18px;
+}
+
+.ww-book .booking-field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.ww-book .booking-field label {
+  color: var(--book-navy);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ww-book .booking-field input,
+.ww-book .booking-field select,
+.ww-book .booking-field textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #dce5eb;
+  background: #fbfcfd;
+  border-radius: 10px;
+  padding: 13px 14px;
+  color: var(--book-navy);
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ww-book .booking-field input,
+.ww-book .booking-field select {
+  min-height: 47px;
+}
+
+.ww-book .booking-field textarea {
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.6;
+}
+
+.ww-book .booking-field input:focus,
+.ww-book .booking-field select:focus,
+.ww-book .booking-field textarea:focus {
+  border-color: var(--book-teal);
+  box-shadow: 0 0 0 3px rgba(0, 169, 157, 0.12);
+  background: #ffffff;
+}
+
+.ww-book .booking-field input::placeholder,
+.ww-book .booking-field textarea::placeholder {
+  color: #9aa9b6;
+}
+
+.ww-book .booking-request-field {
+  margin-top: 23px;
+}
+
+.ww-book .booking-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+
+.ww-book .booking-form-footer > p {
+  margin: 0;
+  color: var(--book-text);
+  font-size: 11px;
+}
+
+.ww-book .booking-form-footer > p span {
+  color: #e74c3c;
+}
+
+.ww-book .booking-submit {
+  border: none;
+  border-radius: 10px;
+  background: var(--book-teal);
+  color: #ffffff;
+  padding: 15px 20px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.ww-book .booking-submit:hover {
+  background: #008e84;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 169, 157, 0.22);
+}
+
+.ww-book .booking-privacy {
+  color: #8593a0;
+  font-size: 10px;
+  line-height: 1.7;
+  margin: 20px 0 0;
+}
+
+/* Selected tour summary */
+
+.ww-book .booking-summary {
+  position: sticky;
+  top: 24px;
+}
+
+.ww-book .summary-image {
+  height: 230px;
+  position: relative;
+  overflow: hidden;
+  background: #eaf0f2;
+}
+
+.ww-book .summary-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.ww-book .booking-summary:hover .summary-image img {
+  transform: scale(1.04);
+}
+
+.ww-book .summary-image-badge {
+  position: absolute;
+  left: 18px;
+  bottom: 17px;
+  color: #ffffff;
+  background: var(--book-teal);
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.ww-book .summary-content {
+  padding: 25px;
+}
+
+.ww-book .summary-content .booking-label {
+  font-size: 10px;
+  margin-bottom: 9px;
+}
+
+.ww-book .summary-content h3 {
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 800;
+  margin: 0 0 10px;
+  color: var(--book-navy);
+}
+
+.ww-book .summary-location {
+  color: var(--book-text);
+  font-size: 12px;
+  margin: 0 0 22px;
+}
+
+.ww-book .summary-location span {
+  color: var(--book-teal);
+  font-size: 17px;
+}
+
+.ww-book .summary-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-top: 1px solid #edf1f4;
+  font-size: 12px;
+}
+
+.ww-book .summary-detail span {
+  color: var(--book-text);
+}
+
+.ww-book .summary-detail strong {
+  color: var(--book-navy);
+  text-align: right;
+}
+
+.ww-book .summary-price {
+  margin-top: 14px;
+  padding: 21px;
+  border-radius: 13px;
+  background: #effaf8;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ww-book .summary-price > span {
+  color: var(--book-text);
+  font-size: 11px;
+}
+
+.ww-book .summary-price > strong {
+  color: var(--book-navy);
+  font-size: 29px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.ww-book .summary-price small {
+  color: #687d8c;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.ww-book .summary-benefits {
+  margin-top: 23px;
+}
+
+.ww-book .summary-benefits p {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  color: var(--book-text);
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 12px 0;
+}
+
+.ww-book .summary-benefits p span {
+  color: var(--book-teal);
+  font-weight: 900;
+}
+
+.ww-book .summary-change-link,
+.ww-book .booking-back-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--book-teal);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.ww-book .summary-change-link:hover,
+.ww-book .booking-back-link:hover {
+  color: var(--book-navy);
+}
+
+/* Confirmation screen */
+
+.ww-book .booking-success {
+  text-align: center;
+  padding: 15px 0;
+}
+
+.ww-book .success-icon {
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  color: #ffffff;
+  background: var(--book-teal);
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.ww-book .booking-success h2 {
+  font-size: 27px;
+  color: var(--book-navy);
+  margin: 0 0 14px;
+}
+
+.ww-book .booking-success > p {
+  color: var(--book-text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.ww-book .success-details {
+  margin: 24px 0;
+  padding: 5px 18px;
+  background: var(--book-light);
+  border-radius: 13px;
+  text-align: left;
+}
+
+.ww-book .success-details > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e1e9ee;
+  font-size: 12px;
+}
+
+.ww-book .success-details > div:last-child {
+  border-bottom: none;
+}
+
+.ww-book .success-details span {
+  color: var(--book-text);
+}
+
+.ww-book .success-details strong {
+  text-align: right;
+  overflow-wrap: anywhere;
+  color: var(--book-navy);
+}
+
+.ww-book .booking-success .booking-note {
+  font-size: 11px;
+  color: #7b8994;
+  margin: 20px 0;
+}
+
+.ww-book .booking-success .booking-submit {
+  display: block;
+  width: 100%;
+}
+
+/* Responsive layout */
+
+@media (max-width: 950px) {
+  .ww-book .booking-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ww-book .booking-summary {
+    position: static;
+    max-width: 620px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .ww-book .booking-form-card {
+    padding: 27px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ww-book .booking-hero {
+    min-height: 390px;
+    padding: 55px 22px;
+    background-position: center;
+  }
+
+  .ww-book .booking-hero h1 {
+    font-size: 36px;
+    letter-spacing: -0.8px;
+  }
+
+  .ww-book .booking-hero-content > p {
+    font-size: 13px;
+  }
+
+  .ww-book .booking-hero-points {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .ww-book .booking-section {
+    padding: 52px 15px 65px;
+  }
+
+  .ww-book .booking-heading {
+    margin-bottom: 28px;
+  }
+
+  .ww-book .booking-form-card {
+    padding: 21px 17px;
+    border-radius: 15px;
+  }
+
+  .ww-book .booking-form-heading h3 {
+    font-size: 20px;
+  }
+
+  .ww-book .booking-input-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .ww-book .booking-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ww-book .booking-submit {
+    width: 100%;
+  }
+
+  .ww-book .summary-image {
+    height: 210px;
+  }
+
+  .ww-book .summary-content {
+    padding: 21px;
+  }
+
+  .ww-book .summary-content h3 {
+    font-size: 22px;
+  }
+
+  .ww-book .summary-price > strong {
+    font-size: 26px;
+  }
+}
